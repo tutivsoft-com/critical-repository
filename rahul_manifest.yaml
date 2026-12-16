@@ -2,10 +2,10 @@ app_name: "critical-repository"
 repo_name: "critical-repository"
 account_origin: "tutivsoft-com"
 lifecycle_status: active
-version: "0.0.1"
+version: "0.0.2"
 ai_model: unknown
 ai_model_confidence: low
-summary_1line: "critical repository"
+summary_1line: "Supporting material and repository metadata"
 secrets_status: preserved
 architecture_doc: architecture.md
 ai_model_doc: ai_model.md

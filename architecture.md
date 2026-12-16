@@ -1,15 +1,7 @@
-# critical-repository architecture
+# Repository structure
 
-Repository: [tutivsoft-com/critical-repository](https://github.com/tutivsoft-com/critical-repository).
+[critical-repository](https://github.com/tutivsoft-com/critical-repository) contains reference material and repository metadata. There is no application build descriptor, graphical interface or server.
 
-critical repository
+The [entry point](start.sh) reads [VERSION](VERSION) relative to its own directory and prints a short guide. It needs Bash and standard shell utilities. It does not read the reference material or make network requests.
 
-This is a source inventory observed on 2026-10-16; it does not establish deployment or runtime readiness.
-
-Project descriptors:
-
-- No application build descriptor is tracked; this repository stores supporting material.
-
-Entry points:
-
-- Refer to the repository README and existing scripts for component-specific operation.
+The [manifest](rahul_manifest.yaml) records current metadata at the top. The dated section preserves the October 2026 inventory.

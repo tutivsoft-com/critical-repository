@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-printf "%s\n" "critical-repository: see README.md and architecture.md for the native app/component workflow."
+version=$(tr -d '\r' < VERSION)
+printf '%s\n' "critical-repository $version" "Supporting material only. See README.md and architecture.md."
